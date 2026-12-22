@@ -17,6 +17,7 @@ function App() {
         </div>
         <div>
           <h1>Get started - FARYHA</h1>
+          <h2>24sp-003-cs</h2>
           <p>
             Edit <code>src/App.jsx</code> and save to test <code>HMR</code>
           </p>
